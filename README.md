@@ -224,7 +224,7 @@ resolves correctly). Long tasks return a run id; `task_status` collects the resu
 1. With Sprites, set a goal of 20 won deals in Salesforce this quarter.
 2. Ask Sprites how many new Salesforce leads came in this month next to our ad spend.
 3. Use Sprites to track Salesforce pipeline created against our LinkedIn budget.
-4. Check with Sprites whether Salesforce is connected on this workspace.
+4. Every Monday, have Sprites check the won-deals goal against last week’s ad spend.
 
 More in [`examples/prompts.md`](examples/prompts.md). Saying "with Sprites" or "use Sprites" helps clients that
 rank their own built-in tools first (Cursor, Grok).

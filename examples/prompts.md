@@ -6,11 +6,14 @@ These work as written in Claude, ChatGPT, Cursor, Codex, Gemini CLI and the othe
 
 - Ask Sprites how many new Salesforce leads came in this month next to our ad spend.
 - Use Sprites to track Salesforce pipeline created against our LinkedIn budget.
-- Check with Sprites whether Salesforce is connected on this workspace.
 
 ## Change, create and launch
 
 - With Sprites, set a goal of 20 won deals in Salesforce this quarter.
+
+## Recurring
+
+- Every Monday, have Sprites check the won-deals goal against last week’s ad spend.
 
 ## Tips
 
