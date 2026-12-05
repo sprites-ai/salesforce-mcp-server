@@ -1,0 +1,31 @@
+{
+  "name": "salesforce-mcp-server",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Salesforce for marketing agents: leads, pipeline and won deals beside ad spend.",
+  "homepage": "https://www.sprites.ai/mcp/salesforce",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sprites-ai/salesforce-mcp-server.git"
+  },
+  "license": "MIT",
+  "author": "Sprites (https://www.sprites.ai)",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sprites"
+  ],
+  "bin": {
+    "salesforce-mcp-server": "bin/server.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mcp-remote": "0.16.7"
+  }
+}

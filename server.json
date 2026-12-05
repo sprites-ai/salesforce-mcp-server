@@ -3,7 +3,7 @@
   "name": "ai.sprites/salesforce",
   "title": "Salesforce by Sprites",
   "description": "Salesforce for marketing agents: leads, pipeline and won deals beside ad spend.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/salesforce",
   "repository": {
     "url": "https://github.com/sprites-ai/salesforce-mcp-server",
@@ -22,6 +22,17 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/salesforce-mcp-server/releases/download/v1.1.0/salesforce-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "923ac87d9109842e7828b9f2b84475ad6322e33561bb851b765b7404f47654d1",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
